@@ -1,11 +1,11 @@
 {
   "appId": "UnitreeRobot",
-  "version": "1.0.7",
-  "size": 251879,
-  "sha256": "51c69b41ddd7b8fe8b86ea2c503f9caa19171ca556e5fcd2d37588ecad3ef5ae",
-  "downloadUrl": "https://github.com/lehoangrobotics2025/UnitreeGreetingRobotUpdate/releases/download/v1.0.7/UnitreeRobot.zip",
+  "version": "1.0.8",
+  "size": 253315,
+  "sha256": "2232422a82f1f1eb6fa716f2c0546e3520c52294fb20d0daa1d0e16c4b8313f0",
+  "downloadUrl": "https://github.com/lehoangrobotics2025/UnitreeGreetingRobotUpdate/releases/download/v1.0.8/UnitreeRobot.zip",
   "releasePageUrl": "https://github.com/lehoangrobotics2025/UnitreeGreetingRobotUpdate/releases/latest",
   "assetName": "UnitreeRobot.zip",
   "installerType": "zip",
-  "signature": "aerCbjMglNe36M+pPEYPlcLWiUCqT7p8VshwWo87wOGfVDt63w1p9W4JsR1CPKkASVip80DbBTajnb9DRyHgyFPQBO0aKrefZPVGImFKVghlc+ZYwpO4HYpVyboRC4F9SeIN/Vi9kbpufNp9NYBZszkuhMkuJzseZKwbmwwoQMuinlM9Skh4noMRR8b2zAmuu+TbF/39XTAMBEYFH7nLxHYXhWZsFZI9Gf42XeZvmHb2zkAup+QRU21FYYur3DRxMv5+2ZgTfcaP2VnZe5Ugoa6SlIuzhAS3iC8kCPr9J6h+nJHds9Te0/upzDErPeC2ydkTvr+xzrUnn9rCk38vUFrMivzyXTJstIGkD5VRKMdJgcvhs8PKiKUKkhW5JbY4Q9d/ihS+fVyU1bZ1snfst1etDQqQZmZhQCnjuNAXkNujstuhaUiOsckN1td9SWuyKk57zEULoraNWomj8Z8F6iW8Usg3dQsXNeMU/dFcm13PYkrGJwbsR22gQKLwlLbS"
+  "signature": "MTCs+eCHPen+do4yh+kZvB084PXZ14dyNoBT5dx4cRQCcri2BBYn4GVuvWLLIanZgEYeDx7f5XOCShpit1FmYEltwAPn+brq2ZqfMg4uIb+Xbv3m7dIfWmncFF1mtJpa8QdQt1Q2FGrdvGNbBn/ihMoExV8b9j+s9R4Nt+LCUf4qOf2DstZAO8bz2SldByAyaMFRy1f7uet8uwkML+Ej+k4S+7mEyUVV10SFeuQIke6Df2qSpHPS7ad4EkqFtMm87HeRN3TnGYH0mZDtVXmuUNka8+Ht8aYMHDHN/aeCaB6KuifnnlHti7xzt7pXpKFCwyQbw5wOyWM+uOOszZ+m/1uqFD16EQLLmhHOst8CwKM1lEMiB/jJuSi1pUCfrmLEdkF+5mtB6icC6XnPbNSLIFBdT388cfL34Xz9rGO/RpjRrV0Zfy1TL6hZHlhM5lEyrmvFj+LrUQfzCa7MSHea5UJ+WkrPE94e5wc6aVgzwy++gzI89LdxoDTDoiGrw65a"
 }
